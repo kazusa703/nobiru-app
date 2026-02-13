@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nobiru - 利用規約 / Terms of Service</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'Hiragino Sans', sans-serif;
+    background: #FFF5E4;
+    color: #3E2723;
+    line-height: 1.8;
+    padding: 0;
+  }
+  .header {
+    background: #FF8C42;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 30px;
+  }
+  .header h1 { font-size: 1.6em; font-weight: 700; }
+  .header .emoji { font-size: 2.5em; margin-bottom: 8px; }
+  .lang-switch {
+    text-align: center;
+    padding: 16px;
+    background: #FFF0DB;
+    border-bottom: 1px solid #FFE0B2;
+  }
+  .lang-switch a {
+    display: inline-block;
+    padding: 6px 20px;
+    margin: 0 6px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9em;
+    cursor: pointer;
+  }
+  .lang-switch a.active {
+    background: #FF8C42;
+    color: white;
+  }
+  .lang-switch a:not(.active) {
+    background: white;
+    color: #FF8C42;
+    border: 1px solid #FF8C42;
+  }
+  .content {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+  h2 {
+    font-size: 1.2em;
+    color: #FF8C42;
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #FFE0B2;
+  }
+  h2:first-of-type { margin-top: 0; }
+  p, li { font-size: 0.95em; margin-bottom: 8px; }
+  ul { padding-left: 1.5em; margin-bottom: 12px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .date { text-align: right; color: #8D6E63; font-size: 0.85em; margin-bottom: 20px; }
+  .back-link {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #FFE0B2;
+  }
+  .back-link a {
+    color: #FF8C42;
+    text-decoration: none;
+    font-weight: 600;
+  }
+</style>
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById(lang).classList.add('active');
+  document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+  document.querySelector('.lang-switch a[onclick*="' + lang + '"]').classList.add('active');
+}
+</script>
+</head>
+<body>
+
+<div class="header">
+  <div class="emoji">🍜</div>
+  <h1>利用規約<br>Terms of Service</h1>
+</div>
+
+<div class="lang-switch">
+  <a class="active" onclick="switchLang('ja')">日本語</a>
+  <a onclick="switchLang('en')">English</a>
+</div>
+
+<div class="content">
+
+<!-- 日本語 -->
+<div id="ja" class="section active">
+  <p class="date">最終更新日: 2025年2月14日</p>
+
+  <h2>1. 規約への同意</h2>
+  <p>Nobiru（以下「本アプリ」）をダウンロード、インストール、または使用することにより、ユーザーは本利用規約に同意したものとみなされます。本規約に同意しない場合は、本アプリを使用しないでください。</p>
+
+  <h2>2. サービスの説明</h2>
+  <p>本アプリは、タスクの締め切りを食べ物の変化アニメーションで可視化するタスク管理アプリケーションです。タスクの作成、管理、完了状況の記録、およびギャラリーでの閲覧機能を提供します。</p>
+
+  <h2>3. 利用条件</h2>
+  <ul>
+    <li>本アプリを利用するには、iOS 17.0 以上を搭載したiPhoneが必要です。</li>
+    <li>本アプリは個人的な非商用利用を目的としています。</li>
+    <li>ユーザーは本アプリを違法な目的に使用してはなりません。</li>
+  </ul>
+
+  <h2>4. 無料版とプレミアム版</h2>
+  <p><strong>無料版の制限：</strong></p>
+  <ul>
+    <li>同時に進行できるタスクは最大5個</li>
+    <li>利用できる食べ物は5種類</li>
+    <li>アプリ内に広告が表示されます</li>
+  </ul>
+  <p><strong>プレミアム版（サブスクリプション）：</strong></p>
+  <ul>
+    <li>月額プラン（¥300 / $2.99）または年額プラン（¥2,000 / $19.99）</li>
+    <li>タスク数無制限</li>
+    <li>すべての食べ物が利用可能</li>
+    <li>広告なし</li>
+  </ul>
+
+  <h2>5. サブスクリプション</h2>
+  <ul>
+    <li>サブスクリプションは Apple の App Store を通じて課金されます。</li>
+    <li>サブスクリプションは現在の期間終了の24時間前までにキャンセルされない限り、自動的に更新されます。</li>
+    <li>更新料金は現在の期間終了前の24時間以内に課金されます。</li>
+    <li>サブスクリプションの管理およびキャンセルは、iOSの「設定」>「Apple ID」>「サブスクリプション」から行えます。</li>
+    <li>無料トライアル期間がある場合、未使用分はサブスクリプション購入時に失効します。</li>
+  </ul>
+
+  <h2>6. ユーザーデータ</h2>
+  <ul>
+    <li>本アプリで作成されたデータはユーザーのデバイス上にのみ保存されます。</li>
+    <li>アプリの削除により、すべてのデータが失われます。開発者はデータの復元に対応できません。</li>
+    <li>データのバックアップはユーザーの責任で行ってください。</li>
+  </ul>
+
+  <h2>7. 知的財産権</h2>
+  <p>本アプリのデザイン、アニメーション、コード、テキスト、およびその他のコンテンツに関する知的財産権は開発者に帰属します。ユーザーは以下の行為を行ってはなりません：</p>
+  <ul>
+    <li>本アプリの逆コンパイル、リバースエンジニアリング、または逆アセンブル</li>
+    <li>本アプリのコンテンツの無断複製、配布、または改変</li>
+    <li>本アプリを基にした派生物の作成</li>
+  </ul>
+
+  <h2>8. 免責事項</h2>
+  <ul>
+    <li>本アプリは「現状のまま」提供されます。開発者は本アプリの完全性、正確性、信頼性について保証しません。</li>
+    <li>本アプリの使用により生じたいかなる損害（タスクの期限管理の失敗を含む）についても、開発者は責任を負いません。</li>
+    <li>本アプリはタスクの期限を視覚的に表現するものであり、正確なタイマーやアラームの代替として使用するものではありません。</li>
+    <li>ネットワーク障害、デバイスの不具合、OSのアップデート等により、アプリが正常に動作しない場合があります。</li>
+  </ul>
+
+  <h2>9. サービスの変更・終了</h2>
+  <p>開発者は、事前の通知なく本アプリの機能の変更、追加、削除、またはサービスの終了を行う権利を有します。</p>
+
+  <h2>10. 利用規約の変更</h2>
+  <p>本利用規約は予告なく変更される場合があります。変更後も本アプリの利用を継続した場合、変更後の規約に同意したものとみなされます。</p>
+
+  <h2>11. 準拠法</h2>
+  <p>本利用規約は日本法に準拠し、日本法に従って解釈されるものとします。</p>
+
+  <h2>12. お問い合わせ</h2>
+  <p>本利用規約に関するご質問は、以下までご連絡ください：</p>
+  <p><strong>メール:</strong> nobiru.app.support@gmail.com</p>
+</div>
+
+<!-- English -->
+<div id="en" class="section">
+  <p class="date">Last updated: February 14, 2025</p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By downloading, installing, or using Nobiru (the "App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
+
+  <h2>2. Description of Service</h2>
+  <p>The App is a task management application that visualizes task deadlines through food transformation animations. It provides features for creating tasks, managing them, recording completion status, and viewing completed tasks in a gallery.</p>
+
+  <h2>3. Usage Conditions</h2>
+  <ul>
+    <li>The App requires an iPhone running iOS 17.0 or later.</li>
+    <li>The App is intended for personal, non-commercial use.</li>
+    <li>Users must not use the App for any illegal purposes.</li>
+  </ul>
+
+  <h2>4. Free and Premium Versions</h2>
+  <p><strong>Free version limitations:</strong></p>
+  <ul>
+    <li>Maximum of 5 concurrent active tasks</li>
+    <li>5 food types available</li>
+    <li>Advertisements are displayed within the App</li>
+  </ul>
+  <p><strong>Premium version (subscription):</strong></p>
+  <ul>
+    <li>Monthly plan (¥300 / $2.99) or yearly plan (¥2,000 / $19.99)</li>
+    <li>Unlimited tasks</li>
+    <li>All food types available</li>
+    <li>Ad-free experience</li>
+  </ul>
+
+  <h2>5. Subscriptions</h2>
+  <ul>
+    <li>Subscriptions are billed through the Apple App Store.</li>
+    <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period.</li>
+    <li>Renewal charges are billed within 24 hours before the end of the current period.</li>
+    <li>You can manage and cancel subscriptions in iOS Settings > Apple ID > Subscriptions.</li>
+    <li>Any unused portion of a free trial period will be forfeited upon purchasing a subscription.</li>
+  </ul>
+
+  <h2>6. User Data</h2>
+  <ul>
+    <li>All data created in the App is stored only on the user's device.</li>
+    <li>Deleting the App will result in the loss of all data. The Developer cannot assist with data recovery.</li>
+    <li>Users are responsible for backing up their own data.</li>
+  </ul>
+
+  <h2>7. Intellectual Property</h2>
+  <p>All intellectual property rights in the App's design, animations, code, text, and other content belong to the Developer. Users must not:</p>
+  <ul>
+    <li>Decompile, reverse engineer, or disassemble the App</li>
+    <li>Reproduce, distribute, or modify the App's content without authorization</li>
+    <li>Create derivative works based on the App</li>
+  </ul>
+
+  <h2>8. Disclaimer</h2>
+  <ul>
+    <li>The App is provided "as is." The Developer makes no warranties regarding the completeness, accuracy, or reliability of the App.</li>
+    <li>The Developer is not liable for any damages arising from the use of the App, including failure to manage task deadlines.</li>
+    <li>The App visually represents task deadlines and is not intended as a replacement for precise timers or alarms.</li>
+    <li>The App may not function properly due to network issues, device malfunctions, or OS updates.</li>
+  </ul>
+
+  <h2>9. Changes to Service</h2>
+  <p>The Developer reserves the right to modify, add, remove features, or discontinue the service without prior notice.</p>
+
+  <h2>10. Changes to Terms</h2>
+  <p>These Terms of Service may be updated without prior notice. Continued use of the App after changes constitutes acceptance of the revised terms.</p>
+
+  <h2>11. Governing Law</h2>
+  <p>These Terms of Service shall be governed by and construed in accordance with the laws of Japan.</p>
+
+  <h2>12. Contact Us</h2>
+  <p>If you have any questions regarding these Terms of Service, please contact us at:</p>
+  <p><strong>Email:</strong> nobiru.app.support@gmail.com</p>
+</div>
+
+</div>
+
+<div class="back-link">
+  <a href="index.html">← Nobiru トップページ / Home</a>
+</div>
+
+</body>
+</html>
